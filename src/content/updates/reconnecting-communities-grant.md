@@ -14,7 +14,7 @@ draft: false
 
 Bluffline, Inc. is proud to announce the award of a $1.2 million Reconnecting Communities Grant from the U.S. Department of Transportation. This funding will support the Escambia Bay Waterfront Access Study, a transformative master planning initiative focused on restoring community connections to the waterfront. The grant will fund master planning, feasibility studies, and preliminary designs for a corridor that has long been severed from the neighborhoods it borders.
 
-> "This grant allows us to take meaningful steps toward fulfilling our mission of reuniting people with their environment and one another. By reconnecting Pensacola's communities to the waterfront, we're not only addressing decades of physical and social division but also creating pathways to opportunity, sustainability and equity for generations to come."
+> "This grant allows us to take meaningful steps toward fulfilling our mission of reuniting people with their environment and one another. By reconnecting Pensacola's communities to the waterfront, we're not only addressing decades of physical and social division but also creating pathways to opportunity and sustainability for generations to come."
 > — T.S. Strickland, Director of Strategy for Bluffline, Inc.
 
 The study area spans from the University of West Florida (UWF) campus, in Ferry Pass, to Chimney Park, in the Bohemia neighborhood, and southward to Corry Station, in West Pensacola. Along this route, the Bluffline envisions creating multi-use paths, pedestrian overpasses, and a water transportation network to reconnect residents with Escambia Bay and essential resources.
